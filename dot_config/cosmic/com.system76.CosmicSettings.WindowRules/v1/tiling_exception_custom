@@ -1,4 +1,4 @@
 // Windows that always open floating. COSMIC Settings > Windows writes to this file too.
 [
-    (appid: "(?i)^1password$", title: ".*", enabled: true),
+    (appid: "(?i)^(1password|com\\.onepassword\\.onepassword)$", title: ".*", enabled: true),
 ]

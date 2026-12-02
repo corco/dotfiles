@@ -357,7 +357,7 @@ window-rule {
 }
 
 window-rule {
-    match app-id=r#"^1password$"#
+    match app-id=r#"(?i)^(1password|com\.onepassword\.onepassword)$"#
 
     open-floating true
 
